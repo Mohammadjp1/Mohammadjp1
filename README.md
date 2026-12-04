@@ -18,6 +18,11 @@ Ground Systems & Teleport Operations · Automation & Cloud · Bilingual JP/EN
 - 🤖 **[ai-noc-alert-triage](https://github.com/Mohammadjp1/ai-noc-alert-triage)** — AI-assisted NOC alarm triage: classifies satellite/network alarms by severity, probable cause and first action, the way an experienced NOC engineer would.
 - 💬 **[satops-ai-assistant](https://github.com/Mohammadjp1/satops-ai-assistant)** — A ChatGPT-style assistant clone specialised for satellite operations: answers ground-station and link questions from a built-in knowledge base.
 
+### Project management (PMP) projects
+
+- 🗂️ **[pmp-project-toolkit](https://github.com/Mohammadjp1/pmp-project-toolkit)** — A practical PMP-style project toolkit built around a real-world teleport migration example: project charter, WBS, milestone schedule, RACI, stakeholder register, communications plan, risk register, change log and lessons learned.
+- 📊 **[earned-value-calculator](https://github.com/Mohammadjp1/earned-value-calculator)** — Python Earned Value Management tool (PV, EV, AC, CPI, SPI, EAC, ETC, VAC, TCPI) with a worked satellite ground-station project example — how I track whether a project is really on schedule and on budget.
+
 ## What I work with
 
 - Satellite communications & RF systems
